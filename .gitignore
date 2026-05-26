@@ -1,0 +1,21 @@
+# OCI credentials — never commit
+oci_api_key.pem
+token/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Gold data cache (downloaded from OCI at runtime)
+gold_data/
+
+# Claude Code internal
+.claude/
+
+# Word temp lock files
+~$*
